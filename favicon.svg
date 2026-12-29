@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="광진팜 귀농아지매 다육정원">
+  <rect width="64" height="64" rx="14" fill="#2f5a3b" />
+  <g transform="translate(32 24)">
+    <g fill="#5e9b6c">
+      <ellipse cx="0" cy="-10" rx="4.6" ry="10" transform="rotate(0)" />
+      <ellipse cx="0" cy="-10" rx="4.6" ry="10" transform="rotate(60)" />
+      <ellipse cx="0" cy="-10" rx="4.6" ry="10" transform="rotate(120)" />
+      <ellipse cx="0" cy="-10" rx="4.6" ry="10" transform="rotate(180)" />
+      <ellipse cx="0" cy="-10" rx="4.6" ry="10" transform="rotate(240)" />
+      <ellipse cx="0" cy="-10" rx="4.6" ry="10" transform="rotate(300)" />
+    </g>
+    <g fill="#8ecb98">
+      <ellipse cx="0" cy="-7.6" rx="3.5" ry="7.6" transform="rotate(30)" />
+      <ellipse cx="0" cy="-7.6" rx="3.5" ry="7.6" transform="rotate(90)" />
+      <ellipse cx="0" cy="-7.6" rx="3.5" ry="7.6" transform="rotate(150)" />
+      <ellipse cx="0" cy="-7.6" rx="3.5" ry="7.6" transform="rotate(210)" />
+      <ellipse cx="0" cy="-7.6" rx="3.5" ry="7.6" transform="rotate(270)" />
+      <ellipse cx="0" cy="-7.6" rx="3.5" ry="7.6" transform="rotate(330)" />
+    </g>
+    <g fill="#c3e8c4">
+      <ellipse cx="0" cy="-4.6" rx="2.5" ry="4.8" transform="rotate(0)" />
+      <ellipse cx="0" cy="-4.6" rx="2.5" ry="4.8" transform="rotate(72)" />
+      <ellipse cx="0" cy="-4.6" rx="2.5" ry="4.8" transform="rotate(144)" />
+      <ellipse cx="0" cy="-4.6" rx="2.5" ry="4.8" transform="rotate(216)" />
+      <ellipse cx="0" cy="-4.6" rx="2.5" ry="4.8" transform="rotate(288)" />
+    </g>
+    <circle cx="0" cy="0" r="2.6" fill="#eaf7e3" />
+  </g>
+  <path d="M19.2 40 H44.8 L41.5 54.2 Q41.1 57 38.6 57 H25.4 Q22.9 57 22.5 54.2 Z" fill="#c86943" />
+  <rect x="16.2" y="34.6" width="31.6" height="6.8" rx="3.4" fill="#a9532f" />
+  <rect x="18.4" y="35.8" width="27.2" height="2.2" rx="1.1" fill="#e08a67" opacity="0.55" />
+  <path d="M24.2 43.5 L25.4 52" stroke="#e9a283" stroke-width="1.8" stroke-linecap="round" opacity="0.8" />
+</svg>
